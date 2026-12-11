@@ -1,3 +1,4 @@
+
 {
   "clinic": {
     "name": "Riverside",
@@ -13,8 +14,34 @@
           "preferredLanguage": "Thai"
         },
         "observations": [
-          { "code": "HR", "value": 118, "unit": "bpm" },
-          { "code": "TEMP", "value": 39.1, "unit": "°C" }
+          {
+            "code": "HR",
+            "value": 118,
+            "unit": "bpm"
+          },
+          {
+            "code": "TEMP",
+            "value": 39.1,
+            "unit": "°C"
+          }
+        ]
+      },
+      {
+        "id": "P-102",
+        "status": "stable",
+        "name": "Alan Walker",
+        "ward": "Music Therapy Ward",
+        "condition": "Coughing",
+        "contact": {
+          "phone": "123-459",
+          "preferredLanguage": "English"
+        },
+        "observations": [
+          {
+            "code": "BP",
+            "value": 118,
+            "unit": "mmHg"
+          }
         ]
       }
     ]
