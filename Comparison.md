@@ -8,8 +8,9 @@ Open `patients.xml` (Week 3 format) and `patients.json` (this week) side by side
 
 How does each format store a patient's `id` and `status`?
 
-- XML: ___
-- JSON: ___
+-XML: As attributes inside the opening <patient> tag, for example <patient id="P-101" status="critical">.
+
+-JSON: As key-value pairs inside the patient object, for example "id": "P-101" and "status": "critical".
 
 ## 2. Lists
 
@@ -34,6 +35,9 @@ ___
 
 In Week 3 you had to write `&amp;` for the ampersand in "Sepsis & dehydration". What does JSON need for the same text? Which characters must be escaped inside a JSON string?
 
+JSON does not need special HTML escaping for the ampersand (&). We can write "Sepsis & dehydration" directly.
+
+Inside a JSON string, quotation marks ("), backslashes (\), and control characters such as newlines and tabs must be escaped.
 ___
 
 ## 5. Each student explains one nested value
