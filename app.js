@@ -16,7 +16,7 @@ async function loadPatients() {
     // TODO 3 — Fetch the JSON file and check the HTTP result.
     //   a) Request "patients.json" with fetch() and await the response.
     //   b) If response.ok is false, throw new Error("Request failed: " + response.status)
-    const response = fetch("patients.js"){
+    const response = fetch("patients.jason"){
       if (response.ok === false){
         Error("Request failed: " + response.status);
       }
