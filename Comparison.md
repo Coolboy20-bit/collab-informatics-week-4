@@ -27,6 +27,7 @@ patients.xml: 912 characters
 patients.json: 1001 characters (530 characters minified)
 
 Why is the indented JSON file larger than the minified version, and which one would a web API usually send?
+Indented JSON is designed for humans to read, while minified JSON is designed to reduce file size and network transfer overhead. A web API will usually send minified JSON
 
 ___
 
