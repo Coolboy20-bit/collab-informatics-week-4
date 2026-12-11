@@ -52,6 +52,5 @@ Write the full path from the top of `patients.json` to one nested value, and the
 
 ## 6. Which format would you choose?
 
-In one or two sentences: when would your team pick JSON, and when would you still pick XML?
-
+We would choose JSON for modern web applications and APIs because it is lightweight, easy to read and works naturally with JavaScript. We would still choose XML when working with systems that require structured markup or existing XML-based applications.
 ___
