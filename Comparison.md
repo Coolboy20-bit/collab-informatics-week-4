@@ -16,16 +16,15 @@ How does each format store a patient's `id` and `status`?
 
 How does each format store Amina Noor's list of allergies?
 
-- XML: ___
-- JSON: ___
+- XML: As repeated `<allergy>` child elements inside the patient element.
+- JSON: As an array of strings, for example `"allergies": ["penicillin", "latex"]`.
 
 ## 3. Size
 
 Copy the numbers from the **XML vs JSON size** panel on your live site.
 
-- patients.xml: ___ characters
-- patients.json: ___ characters
-- patients.json minified: ___ characters
+patients.xml: 912 characters
+patients.json: 1001 characters (530 characters minified)
 
 Why is the indented JSON file larger than the minified version, and which one would a web API usually send?
 
@@ -45,10 +44,11 @@ ___
 Write the full path from the top of `patients.json` to one nested value, and the value it returns. Example: `clinic.patients[0].contact.phone` returns `"555-0142"`. Each student picks a different value.
 
 | Student | Path | Value |
-| --- | --- | --- |
-| ___ | ___ | ___ |
-| ___ | ___ | ___ |
-| ___ | ___ | ___ |
+| Student | Path | Value |
+|---|---|---|
+| Min Han Tun | `clinic.patients[0].contact.phone` | `"555-0142"` |
+| Aung Kyaw Hein | `clinic.patients[1].contact.preferredLanguage` | `"English"` |
+
 
 ## 6. Which format would you choose?
 
